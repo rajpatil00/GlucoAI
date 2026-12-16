@@ -1,1 +1,1 @@
-# DiabetesIQ
+# GlucoAI
